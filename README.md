@@ -8,8 +8,12 @@ Navigation 3 is one of the most exciting updates for Android developers — it o
 ---
 
 ## 🎥 Demo Video
-🎬 Watch the full implementation walkthrough here:  
+🎬 Watch the demo here:  
 👉 
+
+https://github.com/user-attachments/assets/fd567524-f52f-4e99-a460-926371ec9efe
+
+
 
 ---
 
